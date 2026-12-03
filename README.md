@@ -19,3 +19,4 @@ Benefits: it saves money by reducing spoilage and duplicate buying, keeps househ
 A campus lost-and-found app where students post photos and locations of misplaced items.
 Owners can verify their belongings through quick security questions and arrange a safe campus meetup.
 Includes instant notifications when an item matching your description is found.
+Built with an interactive campus map to pinpoint exact drop-off zones and security desks.
