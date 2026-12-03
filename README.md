@@ -14,3 +14,8 @@ It tracks perishables and staples in a shared household ledger with expiry alert
 Problem it solves: manual tracking fails after shopping, causing forgotten ingredients, duplicate purchases, decision fatigue, and food waste. 
 Target users: busy individuals, working parents, students, caregivers, and roommates who need a shared, low-effort way to track home food inventory. 
 Benefits: it saves money by reducing spoilage and duplicate buying, keeps households synced in real time, and turns near-expiry ingredients into ready-to-cook meals.
+
+# FindIt - ASILO
+A campus lost-and-found app where students post photos and locations of misplaced items.
+Owners can verify their belongings through quick security questions and arrange a safe campus meetup.
+Includes instant notifications when an item matching your description is found.
