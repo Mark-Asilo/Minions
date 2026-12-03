@@ -9,7 +9,6 @@ Benefits: it connects students with nearby peers, keeps help safe through verifi
 
 
 # FreshCheck - SIOCHI
-
 FreshCheck is a smart pantry and leftover-management mobile app where users log groceries effortlessly via receipt OCR, photo/video capture, voice, or barcode scans. 
 It tracks perishables and staples in a shared household ledger with expiry alerts, storage tips, geofenced store reminders, and an AI recipe assistant. 
 Problem it solves: manual tracking fails after shopping, causing forgotten ingredients, duplicate purchases, decision fatigue, and food waste. 
